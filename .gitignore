@@ -1,0 +1,14 @@
+# These are files you don't need to push to git
+# because they keep changing over time and they take up
+# space. They aren't code
+.vs/
+*.user
+[Dd]ebug/
+x64/
+x86/
+
+# People usually push along their makefile but due to you
+# using Visual Studio, while I'm the one using Make, I'll
+# ignore Makefile from being pushed
+Makefile
+build
