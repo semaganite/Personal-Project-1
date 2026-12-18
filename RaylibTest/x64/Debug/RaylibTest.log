@@ -1,0 +1,5 @@
+﻿  Test.cpp
+C:\Users\HP\source\repos\RaylibTest\RaylibTest\Test.cpp(44,13): error C2129: static function 'void UpdateFrameGame(void)' declared but not defined
+      C:\Users\HP\source\repos\RaylibTest\RaylibTest\Test.cpp(44,13):
+      see declaration of 'UpdateFrameGame'
+  
