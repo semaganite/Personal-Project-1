@@ -1,3 +1,0 @@
-C:\Users\HP\source\repos\RaylibTest\x64\Debug\raylib.dll
-C:\Users\HP\source\repos\RaylibTest\x64\Debug\glfw3.dll
-C:\Users\HP\source\repos\RaylibTest\RaylibTest\x64\Debug\RaylibTe.12A9C236.Up2Date
